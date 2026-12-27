@@ -1,0 +1,35 @@
+{
+  "showGettingStartedBanner": false,
+  "hasMigratedDailyNoteSettings": false,
+  "hasMigratedWeeklyNoteSettings": false,
+  "daily": {
+    "format": "YYYY-MM-DD",
+    "template": "Templates/Daily-TEMPLATE.md",
+    "folder": "Calendar/Journal/Daily",
+    "enabled": true
+  },
+  "weekly": {
+    "format": "YYYY-[W]ww",
+    "template": "Templates/Weekly-TEMPLATE.md",
+    "folder": "Calendar/Journal/Weekly",
+    "enabled": true
+  },
+  "monthly": {
+    "format": "YYYY-MM",
+    "template": "Templates/Monthly-TEMPLATE.md",
+    "folder": "Calendar/Journal/Monthly",
+    "enabled": true
+  },
+  "quarterly": {
+    "format": "YYYY-[Q]Q",
+    "template": "Templates/Quarterly-TEMPLATE.md",
+    "folder": "Calendar/Journal/Quarterly",
+    "enabled": true
+  },
+  "yearly": {
+    "format": "",
+    "template": "",
+    "folder": "Calendar/Journal/Yearly",
+    "enabled": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "radial-calendar-plugin",
+  "name": "Radial Calendar",
+  "version": "2.3.1",
+  "minAppVersion": "1.1.0",
+  "description": "Day-only 24-hour schedule ring with adaptive labels and visual editing on desktop (local customization).",
+  "author": "Jochen",
+  "authorUrl": "https://github.com/pyjoku",
+  "isDesktopOnly": false
+}

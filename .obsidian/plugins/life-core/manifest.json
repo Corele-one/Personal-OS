@@ -1,0 +1,9 @@
+{
+  "id": "life-core",
+  "name": "Life Core",
+  "version": "1.0.0",
+  "minAppVersion": "1.12.4",
+  "description": "Daily journal tools, based on Radial Calendar by Jochen and Multi-Column Markdown by Cameron Robinson.",
+  "author": "Life",
+  "isDesktopOnly": false
+}

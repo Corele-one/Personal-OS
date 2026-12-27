@@ -1,0 +1,232 @@
+/* Home Page Layout */
+
+.home .inline-title,
+.home .view-header-title,
+.home .cm-header-1,
+.home .HyperMD-header-1 {
+  display: none;
+}
+
+.home .metadata-container {
+  display: none;
+}
+
+.home .markdown-source-view.mod-cm6 .inline-title,
+.home .markdown-source-view.mod-cm6 .cm-line.HyperMD-header.HyperMD-header-1,
+.home .markdown-source-view.mod-cm6 .cm-header-1 {
+  display: none !important;
+}
+
+.home.markdown-preview-view {
+  padding-top: 0.5rem;
+}
+
+/* ===== Banner Quote ===== */
+.home .callout[data-callout="quote"] {
+  background: linear-gradient(135deg, rgba(255, 230, 233, 0.72), rgba(235, 249, 252, 0.82));
+  border: 1px solid rgba(230, 205, 208, 0.65);
+  border-radius: 18px;
+  padding: 0.95em 1.6em;
+  text-align: center;
+  font-size: 0.95em;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.home .callout[data-callout="quote"] .callout-title {
+  display: none;
+}
+
+/* ===== Cards Callout ===== */
+.callout[data-callout="cards"] {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  background: transparent;
+}
+
+.callout[data-callout="cards"] .callout-title {
+  display: none;
+}
+
+.callout[data-callout="cards"] .callout-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 0;
+}
+
+.callout[data-callout="cards"][data-callout-metadata="2"] .callout-content {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.callout[data-callout="cards"][data-callout-metadata="4"] .callout-content {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.callout[data-callout="cards"] .callout-content > p {
+  background: linear-gradient(180deg, rgba(255, 248, 249, 0.9), rgba(250, 250, 252, 0.96));
+  border: 1px solid rgba(214, 214, 220, 0.85);
+  border-radius: 22px;
+  padding: 1.1em 1.35em 1.25em;
+  margin: 0;
+  line-height: 1.9;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.035);
+  min-height: 100%;
+}
+
+.callout[data-callout="cards"] .callout-content > p strong {
+  display: block;
+  margin-bottom: 0.5em;
+  color: #f2a6ac;
+  opacity: 1;
+  font-size: 0.95em;
+  letter-spacing: 0.03em;
+}
+
+.callout[data-callout="cards"] .callout-content > p a {
+  color: #ab92f4;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.callout[data-callout="cards"] .callout-content > p img {
+  margin: 0.2em 0 0.9em;
+  border-radius: 16px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.callout[data-callout="cards"] .callout-content > p br + strong,
+.callout[data-callout="cards"] .callout-content > p br + a {
+  display: inline;
+}
+
+/* ===== Multi-Column Callout ===== */
+div[data-callout="multi-column"].callout {
+  --callout-min-width: 200px;
+  --callout-gap: 14px;
+  --callout-margin: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--callout-gap);
+  background: unset;
+  border: unset;
+  margin: unset;
+  padding: unset;
+}
+
+div[data-callout="multi-column"].callout > .callout-title {
+  display: none;
+}
+
+div[data-callout="multi-column"].callout > .callout-content {
+  display: contents;
+}
+
+div[data-callout="multi-column"].callout > .callout-content > *:is(div, ul) {
+  flex: 1 1 var(--callout-min-width);
+  margin: 0;
+}
+
+div[data-callout="multi-column"].callout .callout {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+}
+
+div[data-callout="multi-column"].callout:not(.is-collapsed) .callout {
+  margin: 0 var(--callout-margin) var(--callout-margin);
+}
+
+div[data-callout="multi-column"].callout .callout .callout-content {
+  flex-grow: 1;
+}
+
+/* ===== Progress bar styling ===== */
+.home progress {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.home progress::-webkit-progress-bar {
+  background: var(--background-modifier-border);
+  border-radius: 4px;
+}
+
+.home progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #F38181, #08D9D6);
+  border-radius: 4px;
+}
+
+/* ===== Dataview table ===== */
+.home .dataview.table-view-table {
+  font-size: 0.9em;
+  border: none;
+}
+
+.home .dataview.table-view-table thead {
+  display: none;
+}
+
+.home .dataview.table-view-table td {
+  border: none;
+  padding: 4px 8px;
+}
+
+.home .dataview.table-view-table tr:hover {
+  background: var(--background-secondary);
+  border-radius: 6px;
+}
+
+/* ===== Dataview list ===== */
+.home .dataview.list-view-ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.home .dataview.list-view-ul li {
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-bottom: 2px;
+}
+
+.home .dataview.list-view-ul li:hover {
+  background: var(--background-secondary);
+}
+
+/* ===== Section headers ===== */
+.home h2 {
+  font-size: 1.1em;
+  margin-top: 1.2em;
+  margin-bottom: 0.5em;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+/* ===== H1 title ===== */
+.home h1 {
+  margin: 0.2em 0 1.2em;
+  font-size: 2.6em;
+  letter-spacing: 0.02em;
+}
+
+.home .markdown-rendered p:has(> strong > a),
+.home .markdown-rendered p:has(> strong) {
+  margin-block: 0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 700px) {
+  .callout[data-callout="cards"] .callout-content {
+    grid-template-columns: 1fr;
+  }
+
+  .callout[data-callout="cards"] .callout-content > p {
+    border-radius: 18px;
+  }
+}
